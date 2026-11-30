@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime data & credentials (NEVER commit)
+hik_viewer/data/
+*.json
+
+# Hikvision SDK binaries & large docs
+lib/
+doc/
+doc_md/
+incEn/
+C# demo/
+ClientDemo/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
